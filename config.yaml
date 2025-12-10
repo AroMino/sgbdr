@@ -1,0 +1,19 @@
+# Configuration du SGBDR
+storage:
+  root_path: "./root"
+  data_dir: "data"
+  metadata_dir: "metadata"
+
+database:
+  default: "default_db"
+
+user:
+  default: "admin"
+
+security:
+  hash_passwords: true
+  password_min_length: 6
+
+system:
+  auto_save: true
+  show_query_time: false

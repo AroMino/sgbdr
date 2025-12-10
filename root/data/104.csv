@@ -1,0 +1,7 @@
+id,nom,prenom,email,salaire,age,departement,date_embauche
+1,Martin,Alice,alice.martin@entreprise.com,75000.0,35,Informatique,2020-01-15
+2,Dupont,Bob,bob.dupont@entreprise.com,65000.0,42,Marketing,2018-03-20
+3,Bernard,Charlie,charlie.bernard@entreprise.com,55000.0,38,RH,2019-06-10
+4,Dubois,David,david.dubois@entreprise.com,70000.0,29,Informatique,2021-02-01
+5,Lambert,Eve,eve.lambert@entreprise.com,60000.0,31,Marketing,2020-07-15
+6,Moreau,Frank,frank.moreau@entreprise.com,50000.0,26,Informatique,2022-01-10

@@ -1,0 +1,4 @@
+name,description,is_system
+admin,Administrateur système,True
+user,Utilisateur standard,True
+readonly,Lecture seule,True

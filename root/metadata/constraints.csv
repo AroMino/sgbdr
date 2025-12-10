@@ -1,0 +1,5 @@
+constraint_id,table_id,name,column,type,expression
+101,103,pk_103_101,id,PRIMARY KEY,
+102,104,pk_104_102,id,PRIMARY KEY,
+103,105,pk_105_103,id,PRIMARY KEY,
+104,106,pk_106_104,id,PRIMARY KEY,

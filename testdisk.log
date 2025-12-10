@@ -1,0 +1,340 @@
+
+
+Sun Nov 16 12:35:59 2025
+Command line: TestDisk
+
+TestDisk 7.2, Data Recovery Utility, February 2024
+Christophe GRENIER <grenier@cgsecurity.org>
+https://www.cgsecurity.org
+OS: Linux, kernel 6.14.10-arch1-1 (#1 SMP PREEMPT_DYNAMIC Wed, 04 Jun 2025 18:52:35 +0000) x86_64
+Compiler: GCC 14.2
+ext2fs lib: 1.47.2, ntfs lib: libntfs-3g, reiserfs lib: none, ewf lib: none, curses lib: ncurses 6.5
+/dev/sda: LBA, HPA, LBA48, DCO support
+/dev/sda: size       976773168 sectors
+/dev/sda: user_max   976773168 sectors
+/dev/sda: native_max 976773168 sectors
+/dev/sda: dco        976773168 sectors
+Warning: can't get size for Disk /dev/mapper/control - 0 B - 0 sectors, sector size=512
+Hard disk list
+Disk /dev/sda - 500 GB / 465 GiB - CHS 60801 255 63, sector size=512 - ST9500325AS, FW:LVM1
+
+Partition table type (auto): EFI GPT
+Disk /dev/sda - 500 GB / 465 GiB - ST9500325AS
+Partition table type: EFI GPT
+
+Interface Advanced
+hdr_size=92
+hdr_lba_self=1
+hdr_lba_alt=976773167 (expected 976773167)
+hdr_lba_start=34
+hdr_lba_end=976773134
+hdr_lba_table=2
+hdr_entries=128
+hdr_entsz=128
+ 1 P EFI System                  2048    1050623    1048576
+ 2 P Linux filesys. data      1050624   80347135   79296512
+ 3 P Linux Swap              80347136   82495487    2148352
+ 4 P Linux filesys. data     82495488  476831743  394336256
+ 5 P MS Data                476831744  723802111  246970368 [Basic data partition]
+     NTFS, blocksize=4096, 126 GB / 117 GiB
+ 6 P MS Data                723802112  968581119  244779008
+     NTFS, blocksize=4096, 125 GB / 116 GiB
+ 7 P Linux Swap             968581120  976773119    8192000
+
+
+dir_partition inode=2
+ 4 P Linux filesys. data     82495488  476831743  394336256
+Directory /
+       2 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 .
+       2 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 ..
+      11 drwx------     0      0     16384 15-Feb-2024 08:24 lost+found
+ 5242881 drwxrwxrwx  1000   1000      4096 16-Nov-2025 12:35 arrow
+ 7995393 drwx------  1001   1001      4096 11-Sep-2024 10:28 anjara
+ 11403265 drwx------  1002   1002      4096 23-Mar-2024 13:45 mit
+      12 -rw-r--r--     0      0      5723  7-Jun-2025 23:34 legacy.map.gz
+ 8781825 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 etc
+
+dir_partition inode=5242881
+ 4 P Linux filesys. data     82495488  476831743  394336256
+Directory /arrow
+ 5242881 drwxrwxrwx  1000   1000      4096 16-Nov-2025 12:35 .
+       2 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 ..
+ 5242882 drwxr-xr-x  1000   1000      4096 10-Apr-2025 16:19 .local
+ 5242887 -rw-r--r--  1000   1000      3526 15-Feb-2024 09:42 .bashrc.original
+ 5242899 drwxr-xr-x  1000   1000      4096 15-Nov-2025 20:11 .config
+ 5244780 -rw-r--r--  1000   1000       307 15-Nov-2025 16:56 .gtkrc-2.0
+ 5245965 drwx------  1000   1000      4096 25-Oct-2024 11:22 .pki
+ 5246082 -rw-r--r--  1000   1000      6164 17-Sep-2025 09:00 .bashrc
+ 5246996 drwxr-xr-x  1000   1000      4096 26-Oct-2024 07:52 .volta
+ 5243730 -rw-r--r--  1000   1000       950 26-Aug-2025 20:31 .profile
+ 5636097 drwxr-xr-x  1000   1000      4096 26-Oct-2024 07:45 .vscode-oss
+ 5242908 -rw-r--r--  1000   1000       220 15-Feb-2024 09:42 .bash_logout
+ 5511670 drwxr-xr-x  1000   1000      4096 12-Jan-2025 10:26 .npm
+ 5520821 drwxr-xr-x  1000   1000      4096  4-Apr-2025 09:02 .mt4
+ 5242890 drwxr-xr-x  1000   1000      4096 16-Nov-2025 12:34 .cache
+ 5506963 drwx------  1000   1000      4096 17-Jun-2025 11:09 .ssh
+ 5901938 drwxr-xr-x  1000   1000      4096 12-Feb-2025 21:16 .vscode
+ 5767171 drwxr-xr-x  1000   1000      4096 18-Feb-2025 13:57 anaconda3
+ 8011544 drwxr-xr-x  1000   1000      4096  6-Oct-2025 14:01 D
+ 5244728 drwxr-xr-x  1000   1000      4096  8-Sep-2025 20:08 Documents
+ 5244749 drwxr-xr-x  1000   1000      4096 18-Jul-2024 13:54 Down
+ 5250063 -rw-r--r--  1000   1000      5618 31-Oct-2024 21:35 .bashrcorg
+ 5250118 -rw-------  1000   1000        88 30-Nov-2024 09:49 .irb_history
+ 8011545 drwxr-xr-x  1000   1000      4096  6-Oct-2025 14:01 C
+ 5244599 -rw-------  1000   1000     24684  1-Nov-2025 10:18 .viminfo
+ 5246663 -rw-------  1000   1000     31914 22-Oct-2025 19:07 .bash_history
+ 5243659 -rw-r--r--  1000   1000       119  8-Jun-2025 20:31 .gitconfig
+ 5247050 drwxr-xr-x  1000   1000      4096 10-Oct-2025 20:59 Videos
+ 5507113 drwxr-xr-x  1000   1000      4096 15-Nov-2025 17:22 MIT
+ 5243977 drwx------  1000   1000      4096 17-Apr-2025 15:59 Desktop
+ 5245030 drwxr-xr-x  1000   1000      4096  7-Aug-2025 10:44 Pictures
+ 5669353 drwxr-xr-x  1000   1000      4096 30-Sep-2025 15:44 Music
+ 5655140 drwxr-xr-x  1000   1000      4096 11-Oct-2025 09:44 .expo
+ 5791958 -rwx------     0   1000       155  3-Nov-2025 15:07 .tokens
+ 6439887 drwxr-xr-x  1000   1000      4096 15-May-2025 10:33 .vim
+ 5669352 drwxr-xr-x  1000   1000      4096 21-Feb-2024 15:19 Templates
+ 5242906 drwxr-xr-x  1000   1000      4096 22-Mar-2025 08:59 .wine
+ 5655600 drwxr-xr-x  1000   1000      4096 15-Nov-2025 17:16 MIT1
+ 5308507 drwxr-xr-x  1000   1000      4096 25-Nov-2024 18:46 Mirror
+ 5250198 -rw-r--r--  1000   1000       387 13-Sep-2025 20:41 .wget-hsts
+ 5769054 drwxr-xr-x  1000   1000      4096 26-Feb-2025 07:49 .conda
+ 5250080 -rw-r--r--     0      0        50 15-Nov-2024 16:02 .vpnpass
+ 5638324 drwxr-xr-x  1000   1000      4096 19-Feb-2025 16:17 .ipython
+ 8004898 drwxr-xr-x  1000   1000      4096 27-Feb-2025 14:07 .var
+ 5649433 drwxr-xr-x  1000   1000      4096 25-Oct-2024 18:44 .icons
+ 5671623 drwxr-xr-x  1000   1000      4096 21-Feb-2024 15:20 Public
+ 5246036 -rw-------  1000   1000     28691 15-Nov-2025 14:18 .psql_history
+ 5250173 -rw-r--r--  1000   1000       327 24-Nov-2024 16:53 .nvidia-settings-rc
+ 5638297 drwxr-xr-x  1000   1000      4096 26-Feb-2025 07:46 .anaconda
+ 5638331 drwxr-xr-x  1000   1000      4096 27-Feb-2025 20:17 .jupyter
+ 5243820 -rw-------  1000   1000     36526 25-Nov-2024 10:12 .bash_history-01137.tmp
+ 5252176 -rw-------  1000   1000         0 25-Nov-2024 10:18 .bash_history-01020.tmp
+ 5247723 -rw-------  1000   1000         0 27-Feb-2025 10:28 .bash_history-00464.tmp
+ 5243835 -rw-------  1000   1000         0 25-Nov-2024 11:23 .bash_history-03097.tmp
+ 5248112 -rw-------  1000   1000        55 27-Feb-2025 06:15 .Xauthority
+ 5250235 -rw-------  1000   1000         0 25-Nov-2024 11:25 .bash_history-01041.tmp
+ 5243833 -rw-------  1000   1000         0 25-Nov-2024 11:44 .bash_history-01104.tmp
+ 5248856 drwxr-xr-x  1000   1000      4096  6-Sep-2025 10:27 .ServiceHub
+ 5285876 -rw-------  1000   1000         0 25-Nov-2024 20:17 .bash_history-13761.tmp
+ 5905747 drwxr-xr-x  1000   1000      4096  6-Feb-2025 13:50 .java
+ 5247430 -rw-r--r--  1000   1000       122 14-Jan-2025 14:11 .fonts.conf
+ 5905821 drwxr-xr-x  1000   1000      4096 12-Jun-2025 15:27 Visual_Paradigm_17.2
+ 5288520 -rw-------  1000   1000         7  2-Aug-2025 11:42 .python_history
+ 6603250 drwxr-xr-x  1000   1000      4096 27-Sep-2025 09:55 .phpls
+ 7119026 drwxr-xr-x  1000   1000      4096 26-Feb-2025 07:46 .continuum
+ 5248104 -rw-r--r--  1000   1000       100 26-Feb-2025 07:47 .condarc
+ 5245617 -rw-------  1000   1000         0 26-Feb-2025 12:27 .bash_history-01018.tmp
+ 5638150 drwxr-xr-x  1000   1000      4096  3-Nov-2025 14:26 .dotnet
+ 5915662 drwxrwxr-x  1000   1000      4096 18-Jul-2024 14:25 .oracle_jre_usage
+ 5410780 drwxrwxr-x  1000   1000      4096 26-Jul-2024 09:38 sketchbook
+ 5245098 drwxr-xr-x  1000   1000      4096  7-Nov-2025 17:51 Downloads
+ 5248109 -rw-------  1000   1000         0 26-Feb-2025 20:36 .bash_history-00854.tmp
+ 5769449 drwxr-xr-x  1000   1000      4096  8-Mar-2025 20:54 .analyseSI
+ 6045107 drwx------  1000   1000      4096 23-Oct-2024 15:57 .dbus
+ 8519901 drwxr-xr-x  1000   1000      4096 18-Sep-2025 11:33 fanorona
+ 5243831 drwxr-xr-x  1000   1000      4096  2-Aug-2025 16:51 .insightface
+ 5769998 drwxr-xr-x  1000   1000      4096 16-Sep-2025 08:42 .th-client
+ 5243910 drwxr-xr-x  1000   1000      4096  6-Aug-2025 10:16 .keras
+ 5806635 drwxr-xr-x  1000   1000      4096 19-Apr-2025 12:51 go
+ 5245274 drwxr-xr-x  1000   1000      4096  6-Aug-2025 20:11 .deepface
+ 5523162 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:56 eclipse-workspace
+ 5252972 -rw-------  1000   1000     30564 10-Apr-2025 13:54 .bash_history-00665.tmp
+ 5656895 drwxr-xr-x  1000   1000      4096 19-May-2025 14:40 DbSchema
+ 5644343 drwxr-xr-x  1000   1000      4096 17-Apr-2025 15:59 .DbSchema
+ 5656436 drwx------  1000   1000      4096 17-Apr-2025 16:05 .com.wisecoders.dbs.DbSchemaApp
+ 5245903 -rw-r--r--  1000   1000        21  8-May-2025 09:44 .xinitrc
+ 5552120 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:44 .eclipse
+ 5552122 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:44 .p2
+ 5656379 drwxr-xr-x  1000   1000      4096 19-Apr-2025 10:34 qt-creator
+ 5552167 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:44 .bnd
+ 5552229 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:45 .m2
+ 5552400 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:46 .swt
+ 5245277 -rw-r--r--  1000   1000      5491 28-Oct-2025 08:17 .zshrc
+ 5541920 drwxr-xr-x  1000   1000      4096 17-Oct-2025 09:57 .oh-my-zsh
+ 5246799 drwxr-x---  1000   1000      4096 26-Aug-2025 18:34 .android
+ 5244301 -rw-r--r--  1000   1000       173 30-Apr-2025 20:18 .zshrc.pre-oh-my-zsh
+ 5246422 -rw-r--r--  1000   1000        14 30-Apr-2025 20:18 .shell.pre-oh-my-zsh
+ 5243903 -rw-r--r--  1000   1000     44788 28-Oct-2025 08:16 .zcompdump
+ 5245350 -rw-------  1000   1000    289884 16-Nov-2025 12:35 .zsh_history
+ 5246707 -rw-r--r--  1000   1000     45215 27-May-2025 09:36 .zcompdump-archlinux-5.9
+ 5243436 -r--r--r--  1000   1000    105168 27-May-2025 09:36 .zcompdump-archlinux-5.9.zwc
+ 5246419 -rw-r--r--  1000   1000     89297 30-Apr-2025 20:54 .p10k.zsh
+ 5245249 -rw-r--r--  1000   1000        21 26-Aug-2025 20:31 .zshenv
+ 5288561 drwxr-xr-x  1000   1000      4096 26-Aug-2025 20:34 .rustup
+ 6168627 drwxr-xr-x  1000   1000      4096  5-May-2025 10:18 numpy
+ 5524785 drwx------  1000   1000      4096 13-Sep-2025 19:40 .mongodb
+ 5523777 drwxr-xr-x  1000   1000      4096 15-Oct-2025 09:37 .cargo
+ 5524269 drwxr-xr-x  1000   1000      4096  5-Sep-2025 17:48 .aspnet
+ 5244613 -rw-r--r--  1000   1000     45414  7-Nov-2025 10:39 .zcompdump-Archlinux-5.9
+ 5245907 -r--r--r--  1000   1000    105240 11-Jun-2025 10:09 .zcompdump-Archlinux-5.9.zwc
+ 5541849 drwxr-xr-x  1000   1000      4096 16-Nov-2025 12:35 sgbdr
+ 8814686 drwx------  1000   1000      4096 27-Oct-2025 20:24 .gnupg
+ 6423142 drwxr-xr-x  1000   1000      4096 31-Aug-2025 09:43 .electron-gyp
+ 8694433 drwxr-xr-x  1000   1000      4096 28-Oct-2025 08:10 .pyenv
+ 5680960 drwxr-xr-x  1000   1000      4096 25-Aug-2025 11:19 runtime-FirstAssistant.application
+ 5247464 -rw-------  1000   1000       289 21-Oct-2025 08:34 .valkeycli_history
+ 5680089 drwxr-xr-x  1000   1000      4096 28-Oct-2025 18:58 .cassandra
+ 5254233 -rw-r--r--  1000   1000        84 28-Oct-2025 11:10 movies.cql
+ 5902813 drwxr-xr-x  1000   1000      4096  5-Nov-2025 08:29 facsci
+ 5243854 drwxr-xr-x  1000   1000      4096 22-Jul-2025 08:30 .zcompdump-Archlinux-5.9.lock
+ 5244153 drwxr-xr-x  1000   1000      4096 29-Jul-2025 20:14 .templateengine
+ 5245115 drwxr-xr-x  1000   1000      4096  3-Nov-2025 14:31 .nuget
+
+dir_partition inode=5541849
+ 4 P Linux filesys. data     82495488  476831743  394336256
+Directory /arrow/sgbdr
+ 5541849 drwxr-xr-x  1000   1000      4096 16-Nov-2025 12:35 .
+ 5242881 drwxrwxrwx  1000   1000      4096 16-Nov-2025 12:35 ..
+ 5810821 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:27 root
+ 5541883 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:20 venv
+ 5516861 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:22 core
+ 5541880 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:26 error
+ 5541854 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:22 models
+ 5541860 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:26 operations
+ 5541866 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:27 parsers
+ 5541872 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:26 utils
+ 5516630 -rw-r--r--  1000   1000      2686 15-Nov-2025 17:45 config.py
+ 5516516 -rw-r--r--  1000   1000       273 15-Nov-2025 17:42 config.yaml
+ 5516546 -rw-r--r--  1000   1000      1498 15-Nov-2025 18:04 initialize.py
+ 5516521 -rw-r--r--  1000   1000      1236 15-Nov-2025 18:22 main.py
+ 5541896 -rw-r--r--  1000   1000     10042 15-Nov-2025 18:03 README.md
+ 5511745 -rw-r--r--  1000   1000      8276 15-Nov-2025 18:29 example.sql
+ 5541898 -rw-r--r--  1000   1000        75 15-Nov-2025 18:23 requirements.txt
+ 5808233 drwxr-xr-x  1000   1000      4096 15-Nov-2025 18:26 __pycache__
+ 5516164 -rw-r--r--  1000   1000      1943 15-Nov-2025 18:25 arb.py
+ 5516664 -rw-r--r--     0      0         0 16-Nov-2025 12:35 testdisk.log
+SIGINT detected! PhotoRec has been killed.
+Directory /arrow
+ 5242881 drwxrwxrwx  1000   1000      4096 16-Nov-2025 12:35 .
+       2 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 ..
+ 5242882 drwxr-xr-x  1000   1000      4096 10-Apr-2025 16:19 .local
+ 5242887 -rw-r--r--  1000   1000      3526 15-Feb-2024 09:42 .bashrc.original
+ 5242899 drwxr-xr-x  1000   1000      4096 15-Nov-2025 20:11 .config
+ 5244780 -rw-r--r--  1000   1000       307 15-Nov-2025 16:56 .gtkrc-2.0
+ 5245965 drwx------  1000   1000      4096 25-Oct-2024 11:22 .pki
+ 5246082 -rw-r--r--  1000   1000      6164 17-Sep-2025 09:00 .bashrc
+ 5246996 drwxr-xr-x  1000   1000      4096 26-Oct-2024 07:52 .volta
+ 5243730 -rw-r--r--  1000   1000       950 26-Aug-2025 20:31 .profile
+ 5636097 drwxr-xr-x  1000   1000      4096 26-Oct-2024 07:45 .vscode-oss
+ 5242908 -rw-r--r--  1000   1000       220 15-Feb-2024 09:42 .bash_logout
+ 5511670 drwxr-xr-x  1000   1000      4096 12-Jan-2025 10:26 .npm
+ 5520821 drwxr-xr-x  1000   1000      4096  4-Apr-2025 09:02 .mt4
+ 5242890 drwxr-xr-x  1000   1000      4096 16-Nov-2025 12:34 .cache
+ 5506963 drwx------  1000   1000      4096 17-Jun-2025 11:09 .ssh
+ 5901938 drwxr-xr-x  1000   1000      4096 12-Feb-2025 21:16 .vscode
+ 5767171 drwxr-xr-x  1000   1000      4096 18-Feb-2025 13:57 anaconda3
+ 8011544 drwxr-xr-x  1000   1000      4096  6-Oct-2025 14:01 D
+ 5244728 drwxr-xr-x  1000   1000      4096  8-Sep-2025 20:08 Documents
+ 5244749 drwxr-xr-x  1000   1000      4096 18-Jul-2024 13:54 Down
+ 5250063 -rw-r--r--  1000   1000      5618 31-Oct-2024 21:35 .bashrcorg
+ 5250118 -rw-------  1000   1000        88 30-Nov-2024 09:49 .irb_history
+ 8011545 drwxr-xr-x  1000   1000      4096  6-Oct-2025 14:01 C
+ 5244599 -rw-------  1000   1000     24684  1-Nov-2025 10:18 .viminfo
+ 5246663 -rw-------  1000   1000     31914 22-Oct-2025 19:07 .bash_history
+ 5243659 -rw-r--r--  1000   1000       119  8-Jun-2025 20:31 .gitconfig
+ 5247050 drwxr-xr-x  1000   1000      4096 10-Oct-2025 20:59 Videos
+ 5507113 drwxr-xr-x  1000   1000      4096 15-Nov-2025 17:22 MIT
+ 5243977 drwx------  1000   1000      4096 17-Apr-2025 15:59 Desktop
+ 5245030 drwxr-xr-x  1000   1000      4096  7-Aug-2025 10:44 Pictures
+ 5669353 drwxr-xr-x  1000   1000      4096 30-Sep-2025 15:44 Music
+ 5655140 drwxr-xr-x  1000   1000      4096 11-Oct-2025 09:44 .expo
+ 5791958 -rwx------     0   1000       155  3-Nov-2025 15:07 .tokens
+ 6439887 drwxr-xr-x  1000   1000      4096 15-May-2025 10:33 .vim
+ 5669352 drwxr-xr-x  1000   1000      4096 21-Feb-2024 15:19 Templates
+ 5242906 drwxr-xr-x  1000   1000      4096 22-Mar-2025 08:59 .wine
+ 5655600 drwxr-xr-x  1000   1000      4096 15-Nov-2025 17:16 MIT1
+ 5308507 drwxr-xr-x  1000   1000      4096 25-Nov-2024 18:46 Mirror
+ 5250198 -rw-r--r--  1000   1000       387 13-Sep-2025 20:41 .wget-hsts
+ 5769054 drwxr-xr-x  1000   1000      4096 26-Feb-2025 07:49 .conda
+ 5250080 -rw-r--r--     0      0        50 15-Nov-2024 16:02 .vpnpass
+ 5638324 drwxr-xr-x  1000   1000      4096 19-Feb-2025 16:17 .ipython
+ 8004898 drwxr-xr-x  1000   1000      4096 27-Feb-2025 14:07 .var
+ 5649433 drwxr-xr-x  1000   1000      4096 25-Oct-2024 18:44 .icons
+ 5671623 drwxr-xr-x  1000   1000      4096 21-Feb-2024 15:20 Public
+ 5246036 -rw-------  1000   1000     28691 15-Nov-2025 14:18 .psql_history
+ 5250173 -rw-r--r--  1000   1000       327 24-Nov-2024 16:53 .nvidia-settings-rc
+ 5638297 drwxr-xr-x  1000   1000      4096 26-Feb-2025 07:46 .anaconda
+ 5638331 drwxr-xr-x  1000   1000      4096 27-Feb-2025 20:17 .jupyter
+ 5243820 -rw-------  1000   1000     36526 25-Nov-2024 10:12 .bash_history-01137.tmp
+ 5252176 -rw-------  1000   1000         0 25-Nov-2024 10:18 .bash_history-01020.tmp
+ 5247723 -rw-------  1000   1000         0 27-Feb-2025 10:28 .bash_history-00464.tmp
+ 5243835 -rw-------  1000   1000         0 25-Nov-2024 11:23 .bash_history-03097.tmp
+ 5248112 -rw-------  1000   1000        55 27-Feb-2025 06:15 .Xauthority
+ 5250235 -rw-------  1000   1000         0 25-Nov-2024 11:25 .bash_history-01041.tmp
+ 5243833 -rw-------  1000   1000         0 25-Nov-2024 11:44 .bash_history-01104.tmp
+ 5248856 drwxr-xr-x  1000   1000      4096  6-Sep-2025 10:27 .ServiceHub
+ 5285876 -rw-------  1000   1000         0 25-Nov-2024 20:17 .bash_history-13761.tmp
+ 5905747 drwxr-xr-x  1000   1000      4096  6-Feb-2025 13:50 .java
+ 5247430 -rw-r--r--  1000   1000       122 14-Jan-2025 14:11 .fonts.conf
+ 5905821 drwxr-xr-x  1000   1000      4096 12-Jun-2025 15:27 Visual_Paradigm_17.2
+ 5288520 -rw-------  1000   1000         7  2-Aug-2025 11:42 .python_history
+ 6603250 drwxr-xr-x  1000   1000      4096 27-Sep-2025 09:55 .phpls
+ 7119026 drwxr-xr-x  1000   1000      4096 26-Feb-2025 07:46 .continuum
+ 5248104 -rw-r--r--  1000   1000       100 26-Feb-2025 07:47 .condarc
+ 5245617 -rw-------  1000   1000         0 26-Feb-2025 12:27 .bash_history-01018.tmp
+ 5638150 drwxr-xr-x  1000   1000      4096  3-Nov-2025 14:26 .dotnet
+ 5915662 drwxrwxr-x  1000   1000      4096 18-Jul-2024 14:25 .oracle_jre_usage
+ 5410780 drwxrwxr-x  1000   1000      4096 26-Jul-2024 09:38 sketchbook
+ 5245098 drwxr-xr-x  1000   1000      4096  7-Nov-2025 17:51 Downloads
+ 5248109 -rw-------  1000   1000         0 26-Feb-2025 20:36 .bash_history-00854.tmp
+ 5769449 drwxr-xr-x  1000   1000      4096  8-Mar-2025 20:54 .analyseSI
+ 6045107 drwx------  1000   1000      4096 23-Oct-2024 15:57 .dbus
+ 8519901 drwxr-xr-x  1000   1000      4096 18-Sep-2025 11:33 fanorona
+ 5243831 drwxr-xr-x  1000   1000      4096  2-Aug-2025 16:51 .insightface
+ 5769998 drwxr-xr-x  1000   1000      4096 16-Sep-2025 08:42 .th-client
+ 5243910 drwxr-xr-x  1000   1000      4096  6-Aug-2025 10:16 .keras
+ 5806635 drwxr-xr-x  1000   1000      4096 19-Apr-2025 12:51 go
+ 5245274 drwxr-xr-x  1000   1000      4096  6-Aug-2025 20:11 .deepface
+ 5523162 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:56 eclipse-workspace
+ 5252972 -rw-------  1000   1000     30564 10-Apr-2025 13:54 .bash_history-00665.tmp
+ 5656895 drwxr-xr-x  1000   1000      4096 19-May-2025 14:40 DbSchema
+ 5644343 drwxr-xr-x  1000   1000      4096 17-Apr-2025 15:59 .DbSchema
+ 5656436 drwx------  1000   1000      4096 17-Apr-2025 16:05 .com.wisecoders.dbs.DbSchemaApp
+ 5245903 -rw-r--r--  1000   1000        21  8-May-2025 09:44 .xinitrc
+ 5552120 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:44 .eclipse
+ 5552122 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:44 .p2
+ 5656379 drwxr-xr-x  1000   1000      4096 19-Apr-2025 10:34 qt-creator
+ 5552167 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:44 .bnd
+ 5552229 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:45 .m2
+ 5552400 drwxr-xr-x  1000   1000      4096 25-Aug-2025 09:46 .swt
+ 5245277 -rw-r--r--  1000   1000      5491 28-Oct-2025 08:17 .zshrc
+ 5541920 drwxr-xr-x  1000   1000      4096 17-Oct-2025 09:57 .oh-my-zsh
+ 5246799 drwxr-x---  1000   1000      4096 26-Aug-2025 18:34 .android
+ 5244301 -rw-r--r--  1000   1000       173 30-Apr-2025 20:18 .zshrc.pre-oh-my-zsh
+ 5246422 -rw-r--r--  1000   1000        14 30-Apr-2025 20:18 .shell.pre-oh-my-zsh
+ 5243903 -rw-r--r--  1000   1000     44788 28-Oct-2025 08:16 .zcompdump
+ 5245350 -rw-------  1000   1000    289884 16-Nov-2025 12:35 .zsh_history
+ 5246707 -rw-r--r--  1000   1000     45215 27-May-2025 09:36 .zcompdump-archlinux-5.9
+ 5243436 -r--r--r--  1000   1000    105168 27-May-2025 09:36 .zcompdump-archlinux-5.9.zwc
+ 5246419 -rw-r--r--  1000   1000     89297 30-Apr-2025 20:54 .p10k.zsh
+ 5245249 -rw-r--r--  1000   1000        21 26-Aug-2025 20:31 .zshenv
+ 5288561 drwxr-xr-x  1000   1000      4096 26-Aug-2025 20:34 .rustup
+ 6168627 drwxr-xr-x  1000   1000      4096  5-May-2025 10:18 numpy
+ 5524785 drwx------  1000   1000      4096 13-Sep-2025 19:40 .mongodb
+ 5523777 drwxr-xr-x  1000   1000      4096 15-Oct-2025 09:37 .cargo
+ 5524269 drwxr-xr-x  1000   1000      4096  5-Sep-2025 17:48 .aspnet
+ 5244613 -rw-r--r--  1000   1000     45414  7-Nov-2025 10:39 .zcompdump-Archlinux-5.9
+ 5245907 -r--r--r--  1000   1000    105240 11-Jun-2025 10:09 .zcompdump-Archlinux-5.9.zwc
+ 5541849 drwxr-xr-x  1000   1000      4096 16-Nov-2025 12:35 sgbdr
+ 8814686 drwx------  1000   1000      4096 27-Oct-2025 20:24 .gnupg
+ 6423142 drwxr-xr-x  1000   1000      4096 31-Aug-2025 09:43 .electron-gyp
+ 8694433 drwxr-xr-x  1000   1000      4096 28-Oct-2025 08:10 .pyenv
+ 5680960 drwxr-xr-x  1000   1000      4096 25-Aug-2025 11:19 runtime-FirstAssistant.application
+ 5247464 -rw-------  1000   1000       289 21-Oct-2025 08:34 .valkeycli_history
+ 5680089 drwxr-xr-x  1000   1000      4096 28-Oct-2025 18:58 .cassandra
+ 5254233 -rw-r--r--  1000   1000        84 28-Oct-2025 11:10 movies.cql
+ 5902813 drwxr-xr-x  1000   1000      4096  5-Nov-2025 08:29 facsci
+ 5243854 drwxr-xr-x  1000   1000      4096 22-Jul-2025 08:30 .zcompdump-Archlinux-5.9.lock
+ 5244153 drwxr-xr-x  1000   1000      4096 29-Jul-2025 20:14 .templateengine
+ 5245115 drwxr-xr-x  1000   1000      4096  3-Nov-2025 14:31 .nuget
+Directory /
+       2 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 .
+       2 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 ..
+      11 drwx------     0      0     16384 15-Feb-2024 08:24 lost+found
+ 5242881 drwxrwxrwx  1000   1000      4096 16-Nov-2025 12:35 arrow
+ 7995393 drwx------  1001   1001      4096 11-Sep-2024 10:28 anjara
+ 11403265 drwx------  1002   1002      4096 23-Mar-2024 13:45 mit
+      12 -rw-r--r--     0      0      5723  7-Jun-2025 23:34 legacy.map.gz
+ 8781825 drwxr-xr-x     0      0      4096  7-Jun-2025 23:38 etc
+
+TestDisk exited normally.

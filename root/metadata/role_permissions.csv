@@ -1,0 +1,8 @@
+role_name,privilege,object_type,object_name
+admin,ALL,DATABASE,*
+admin,ALL,TABLE,*
+user,SELECT,TABLE,*
+user,INSERT,TABLE,*
+user,UPDATE,TABLE,*
+user,DELETE,TABLE,*
+readonly,SELECT,TABLE,*

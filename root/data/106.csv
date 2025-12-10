@@ -1,0 +1,6 @@
+id,nom,employe_id,date_debut,date_fin,statut
+1,Site Web,1,2024-01-01,2024-06-30,En cours
+2,Campagne Pub,2,2024-02-01,2024-04-30,Terminé
+3,Recrutement,3,2024-03-01,2024-12-31,En cours
+4,Application Mobile,4,2024-01-15,2024-08-31,En cours
+5,Étude de Marché,5,2024-02-15,2024-05-31,En cours
